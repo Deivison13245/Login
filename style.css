@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #005594;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background-color: #FFFFFF;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.logo img {
+    width: 120px;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    background-color: #f7c794;
+    color: #555;
+    outline: none;
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+.btn-acessar {
+    background-color: #F78B1F; 
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.btn-esqueci {
+    display: block;
+    margin-top: 20px;
+    color: #005594;
+    text-decoration: underline;
+    font-size: 0.9rem;
+}
+
+.footer-senac {
+    color: white;
+    padding-bottom: 20px;
+    font-size: 0.8rem;
+    text-align: center;
+}

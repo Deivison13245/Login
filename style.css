@@ -73,4 +73,6 @@ input::placeholder {
     padding-bottom: 20px;
     font-size: 0.8rem;
     text-align: center;
+    font-size: 20px;
+    font-weight: 300;
 }
